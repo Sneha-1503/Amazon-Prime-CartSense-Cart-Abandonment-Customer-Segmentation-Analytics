@@ -1,6 +1,3 @@
-# Amazon-Prime-CartSense-Cart-Abandonment-Customer-Segmentation-Analytics
-
-
 # Amazon Prime Cart Abandonment Analysis
 
 ## Project Overview
